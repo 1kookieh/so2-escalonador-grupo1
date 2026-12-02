@@ -1,0 +1,9 @@
+services:
+  experimentos:
+    build: .
+    image: so2-grupo1
+    cpus: 1
+    volumes:
+      - ./entradas:/app/entradas
+      - ./resultados:/app/resultados
+    command: python3 scripts/rodar_experimentos.py
