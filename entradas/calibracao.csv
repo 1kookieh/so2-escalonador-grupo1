@@ -1,0 +1,4 @@
+tipo,limite,alvo_ms,tempo_mediano_ms,tempo_min_ms,tempo_max_ms,primos
+curta,2625000,200,200.0,198.2,207.6,191557
+media,8244000,1000,1008.0,1000.2,1015.1,555114
+longa,13179000,2000,1945.1,1938.2,2074.1,860096
