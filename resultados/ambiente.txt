@@ -1,0 +1,19 @@
+== processador ==
+CPU(s):                                  4
+Model name:                              AMD Ryzen 7 5700X 8-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+== memoria ==
+               total        used        free      shared  buff/cache   available
+Mem:            8938         863        5713           3        2561        8075
+== sistema ==
+Linux 6.18.33.2-microsoft-standard-WSL2 x86_64
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+== docker ==
+Docker version 29.1.3, build 29.1.3-0ubuntu4.1
+servidor 29.1.3
+cgroup 2 driver systemd runtime runc
+== gcc na imagem ==
+gcc (Debian 12.2.0-14+deb12u1) 12.2.0
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"

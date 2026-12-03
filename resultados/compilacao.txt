@@ -1,0 +1,4 @@
+gcc -O2 -Wall -Wextra -o bin/trabalhador src/trabalhador.c
+gcc -O2 -Wall -Wextra -o bin/escalonador src/escalonador.c
+codigo=0
+gcc (Debian 12.2.0-14+deb12u1) 12.2.0
