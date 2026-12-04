@@ -1,0 +1,2 @@
+cenario,politica,quantum_ms,repeticao,espera_media_ms,resposta_media_ms,espera_max_ms,turnaround_medio_ms,suspensoes_total,tempo_total_ms
+D,rr,50,3,9435.269,231.382,9527.796,10492.063,207,10580.868
