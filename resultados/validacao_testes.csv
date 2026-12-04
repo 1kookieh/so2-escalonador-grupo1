@@ -1,0 +1,40 @@
+teste,esperado,obtido,resultado
+trabalhador 1000000,78498,78498,passou
+trabalhador 2000000,148933,148933,passou
+trabalhador sem argumento,codigo 2,codigo 2,passou
+trabalhador com limite invalido,codigo 2,codigo 2,passou
+escalonador sem argumentos,codigo 2,codigo 2,passou
+rr sem quantum,codigo 2,codigo 2,passou
+politica desconhecida,codigo 2,codigo 2,passou
+"exemplo do enunciado, fcfs: codigo de saida e ECHILD","codigo 0, ECHILD ok",codigo 0,passou
+"exemplo do enunciado, fcfs: todas as tarefas finalizadas",ok,ok,passou
+"exemplo do enunciado, fcfs: resultado igual a contar_primos(limite)",ok,ok,passou
+"exemplo do enunciado, fcfs: nunca duas tarefas rodando ao mesmo tempo",ok,[],passou
+"exemplo do enunciado, fcfs: suspensoes de processos.csv batem com eventos.csv",ok,ok,passou
+"exemplo do enunciado, fcfs: zero suspensoes",ok,0 suspensoes,passou
+"exemplo do enunciado, fcfs: ordem de inicio conforme a politica",ok,ok,passou
+"exemplo do enunciado, prioridade: codigo de saida e ECHILD","codigo 0, ECHILD ok",codigo 0,passou
+"exemplo do enunciado, prioridade: todas as tarefas finalizadas",ok,ok,passou
+"exemplo do enunciado, prioridade: resultado igual a contar_primos(limite)",ok,ok,passou
+"exemplo do enunciado, prioridade: nunca duas tarefas rodando ao mesmo tempo",ok,[],passou
+"exemplo do enunciado, prioridade: suspensoes de processos.csv batem com eventos.csv",ok,ok,passou
+"exemplo do enunciado, prioridade: zero suspensoes",ok,0 suspensoes,passou
+"exemplo do enunciado, prioridade: ordem de inicio conforme a politica",ok,ok,passou
+"exemplo do enunciado, rr q=50: codigo de saida e ECHILD","codigo 0, ECHILD ok",codigo 0,passou
+"exemplo do enunciado, rr q=50: todas as tarefas finalizadas",ok,ok,passou
+"exemplo do enunciado, rr q=50: resultado igual a contar_primos(limite)",ok,ok,passou
+"exemplo do enunciado, rr q=50: nunca duas tarefas rodando ao mesmo tempo",ok,[],passou
+"exemplo do enunciado, rr q=50: suspensoes de processos.csv batem com eventos.csv",ok,ok,passou
+"exemplo do enunciado, rr q=50: RR: maior excesso sobre o quantum (ms)",ok,0.275 em P3,passou
+"exemplo do enunciado, rr q=50: RR: nenhuma fatia menor que o quantum",ok,menor excesso 0.091,passou
+"exemplo do enunciado, rr q=10: codigo de saida e ECHILD","codigo 0, ECHILD ok",codigo 0,passou
+"exemplo do enunciado, rr q=10: todas as tarefas finalizadas",ok,ok,passou
+"exemplo do enunciado, rr q=10: resultado igual a contar_primos(limite)",ok,ok,passou
+"exemplo do enunciado, rr q=10: nunca duas tarefas rodando ao mesmo tempo",ok,[],passou
+"exemplo do enunciado, rr q=10: suspensoes de processos.csv batem com eventos.csv",ok,ok,passou
+"exemplo do enunciado, rr q=10: RR: maior excesso sobre o quantum (ms)",ok,10.459 em P1,passou
+"exemplo do enunciado, rr q=10: RR: nenhuma fatia menor que o quantum",ok,menor excesso 0.109,passou
+rr com quantum maior que qualquer tarefa,0 suspensoes,0 suspensoes,passou
+fcfs inicia por ordem de chegada,"P1,P2,P3,P4,P5","P1,P2,P3,P4,P5",passou
+prioridade no exemplo do enunciado,"P2,P1,P4,P5,P3","P2,P1,P4,P5,P3",passou
+"prioridade: P1 (menos prioritaria, chegou primeiro) termina por ultimo",P1 ultimo,ultimo = P1,passou
