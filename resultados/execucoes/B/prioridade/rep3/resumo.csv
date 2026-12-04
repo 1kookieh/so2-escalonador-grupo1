@@ -1,0 +1,2 @@
+cenario,politica,quantum_ms,repeticao,espera_media_ms,resposta_media_ms,espera_max_ms,turnaround_medio_ms,suspensoes_total,tempo_total_ms
+B,prioridade,0,3,7484.765,7484.765,11217.460,8626.602,0,11424.338
