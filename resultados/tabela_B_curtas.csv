@@ -1,0 +1,6 @@
+politica,quantum_ms,espera_curtas_media_ms,espera_curtas_desvio_ms,espera_longas_media_ms,resposta_curtas_media_ms
+fcfs,0,10561.790,148.669,4054.480,10561.790
+rr,10,1960.903,31.412,9348.196,77.485
+rr,50,2075.927,7.572,9147.644,357.065
+rr,200,2831.623,7.949,9152.639,1408.167
+prioridade,0,10686.719,214.931,4119.828,10686.719
