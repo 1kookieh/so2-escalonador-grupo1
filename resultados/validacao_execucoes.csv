@@ -1,0 +1,705 @@
+cenario,config,repeticao,teste,resultado,detalhe
+A,fcfs,rep1,todas as tarefas finalizadas,ok,
+A,fcfs,rep1,resultado igual a contar_primos(limite),ok,
+A,fcfs,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,fcfs,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+A,fcfs,rep1,zero suspensoes,ok,0 suspensoes
+A,fcfs,rep1,ordem de inicio conforme a politica,ok,
+A,fcfs,rep1,waitpid(-1) retornou ECHILD,ok,
+A,fcfs,rep2,todas as tarefas finalizadas,ok,
+A,fcfs,rep2,resultado igual a contar_primos(limite),ok,
+A,fcfs,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,fcfs,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+A,fcfs,rep2,zero suspensoes,ok,0 suspensoes
+A,fcfs,rep2,ordem de inicio conforme a politica,ok,
+A,fcfs,rep2,waitpid(-1) retornou ECHILD,ok,
+A,fcfs,rep3,todas as tarefas finalizadas,ok,
+A,fcfs,rep3,resultado igual a contar_primos(limite),ok,
+A,fcfs,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,fcfs,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+A,fcfs,rep3,zero suspensoes,ok,0 suspensoes
+A,fcfs,rep3,ordem de inicio conforme a politica,ok,
+A,fcfs,rep3,waitpid(-1) retornou ECHILD,ok,
+A,fcfs,rep4,todas as tarefas finalizadas,ok,
+A,fcfs,rep4,resultado igual a contar_primos(limite),ok,
+A,fcfs,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,fcfs,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+A,fcfs,rep4,zero suspensoes,ok,0 suspensoes
+A,fcfs,rep4,ordem de inicio conforme a politica,ok,
+A,fcfs,rep4,waitpid(-1) retornou ECHILD,ok,
+A,fcfs,rep5,todas as tarefas finalizadas,ok,
+A,fcfs,rep5,resultado igual a contar_primos(limite),ok,
+A,fcfs,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,fcfs,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+A,fcfs,rep5,zero suspensoes,ok,0 suspensoes
+A,fcfs,rep5,ordem de inicio conforme a politica,ok,
+A,fcfs,rep5,waitpid(-1) retornou ECHILD,ok,
+A,prioridade,rep1,todas as tarefas finalizadas,ok,
+A,prioridade,rep1,resultado igual a contar_primos(limite),ok,
+A,prioridade,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,prioridade,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+A,prioridade,rep1,zero suspensoes,ok,0 suspensoes
+A,prioridade,rep1,ordem de inicio conforme a politica,ok,
+A,prioridade,rep1,waitpid(-1) retornou ECHILD,ok,
+A,prioridade,rep2,todas as tarefas finalizadas,ok,
+A,prioridade,rep2,resultado igual a contar_primos(limite),ok,
+A,prioridade,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,prioridade,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+A,prioridade,rep2,zero suspensoes,ok,0 suspensoes
+A,prioridade,rep2,ordem de inicio conforme a politica,ok,
+A,prioridade,rep2,waitpid(-1) retornou ECHILD,ok,
+A,prioridade,rep3,todas as tarefas finalizadas,ok,
+A,prioridade,rep3,resultado igual a contar_primos(limite),ok,
+A,prioridade,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,prioridade,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+A,prioridade,rep3,zero suspensoes,ok,0 suspensoes
+A,prioridade,rep3,ordem de inicio conforme a politica,ok,
+A,prioridade,rep3,waitpid(-1) retornou ECHILD,ok,
+A,prioridade,rep4,todas as tarefas finalizadas,ok,
+A,prioridade,rep4,resultado igual a contar_primos(limite),ok,
+A,prioridade,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,prioridade,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+A,prioridade,rep4,zero suspensoes,ok,0 suspensoes
+A,prioridade,rep4,ordem de inicio conforme a politica,ok,
+A,prioridade,rep4,waitpid(-1) retornou ECHILD,ok,
+A,prioridade,rep5,todas as tarefas finalizadas,ok,
+A,prioridade,rep5,resultado igual a contar_primos(limite),ok,
+A,prioridade,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,prioridade,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+A,prioridade,rep5,zero suspensoes,ok,0 suspensoes
+A,prioridade,rep5,ordem de inicio conforme a politica,ok,
+A,prioridade,rep5,waitpid(-1) retornou ECHILD,ok,
+A,rr_q10,rep1,todas as tarefas finalizadas,ok,
+A,rr_q10,rep1,resultado igual a contar_primos(limite),ok,
+A,rr_q10,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q10,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q10,rep1,RR: maior excesso sobre o quantum (ms),ok,6.140 em P9
+A,rr_q10,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.039
+A,rr_q10,rep1,waitpid(-1) retornou ECHILD,ok,
+A,rr_q10,rep2,todas as tarefas finalizadas,ok,
+A,rr_q10,rep2,resultado igual a contar_primos(limite),ok,
+A,rr_q10,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q10,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q10,rep2,RR: maior excesso sobre o quantum (ms),ok,24.500 em P1
+A,rr_q10,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.037
+A,rr_q10,rep2,waitpid(-1) retornou ECHILD,ok,
+A,rr_q10,rep3,todas as tarefas finalizadas,ok,
+A,rr_q10,rep3,resultado igual a contar_primos(limite),ok,
+A,rr_q10,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q10,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q10,rep3,RR: maior excesso sobre o quantum (ms),ok,25.894 em P7
+A,rr_q10,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.042
+A,rr_q10,rep3,waitpid(-1) retornou ECHILD,ok,
+A,rr_q10,rep4,todas as tarefas finalizadas,ok,
+A,rr_q10,rep4,resultado igual a contar_primos(limite),ok,
+A,rr_q10,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q10,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q10,rep4,RR: maior excesso sobre o quantum (ms),ok,78.254 em P3
+A,rr_q10,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.028
+A,rr_q10,rep4,waitpid(-1) retornou ECHILD,ok,
+A,rr_q10,rep5,todas as tarefas finalizadas,ok,
+A,rr_q10,rep5,resultado igual a contar_primos(limite),ok,
+A,rr_q10,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q10,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q10,rep5,RR: maior excesso sobre o quantum (ms),ok,19.918 em P10
+A,rr_q10,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.049
+A,rr_q10,rep5,waitpid(-1) retornou ECHILD,ok,
+A,rr_q200,rep1,todas as tarefas finalizadas,ok,
+A,rr_q200,rep1,resultado igual a contar_primos(limite),ok,
+A,rr_q200,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q200,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q200,rep1,RR: maior excesso sobre o quantum (ms),ok,5.240 em P6
+A,rr_q200,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.145
+A,rr_q200,rep1,waitpid(-1) retornou ECHILD,ok,
+A,rr_q200,rep2,todas as tarefas finalizadas,ok,
+A,rr_q200,rep2,resultado igual a contar_primos(limite),ok,
+A,rr_q200,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q200,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q200,rep2,RR: maior excesso sobre o quantum (ms),ok,2.178 em P1
+A,rr_q200,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.267
+A,rr_q200,rep2,waitpid(-1) retornou ECHILD,ok,
+A,rr_q200,rep3,todas as tarefas finalizadas,ok,
+A,rr_q200,rep3,resultado igual a contar_primos(limite),ok,
+A,rr_q200,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q200,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q200,rep3,RR: maior excesso sobre o quantum (ms),ok,0.777 em P3
+A,rr_q200,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.092
+A,rr_q200,rep3,waitpid(-1) retornou ECHILD,ok,
+A,rr_q200,rep4,todas as tarefas finalizadas,ok,
+A,rr_q200,rep4,resultado igual a contar_primos(limite),ok,
+A,rr_q200,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q200,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q200,rep4,RR: maior excesso sobre o quantum (ms),ok,0.389 em P4
+A,rr_q200,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.235
+A,rr_q200,rep4,waitpid(-1) retornou ECHILD,ok,
+A,rr_q200,rep5,todas as tarefas finalizadas,ok,
+A,rr_q200,rep5,resultado igual a contar_primos(limite),ok,
+A,rr_q200,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q200,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q200,rep5,RR: maior excesso sobre o quantum (ms),ok,1.689 em P9
+A,rr_q200,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.097
+A,rr_q200,rep5,waitpid(-1) retornou ECHILD,ok,
+A,rr_q50,rep1,todas as tarefas finalizadas,ok,
+A,rr_q50,rep1,resultado igual a contar_primos(limite),ok,
+A,rr_q50,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q50,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q50,rep1,RR: maior excesso sobre o quantum (ms),ok,1.221 em P10
+A,rr_q50,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.090
+A,rr_q50,rep1,waitpid(-1) retornou ECHILD,ok,
+A,rr_q50,rep2,todas as tarefas finalizadas,ok,
+A,rr_q50,rep2,resultado igual a contar_primos(limite),ok,
+A,rr_q50,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q50,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q50,rep2,RR: maior excesso sobre o quantum (ms),ok,3.187 em P5
+A,rr_q50,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.095
+A,rr_q50,rep2,waitpid(-1) retornou ECHILD,ok,
+A,rr_q50,rep3,todas as tarefas finalizadas,ok,
+A,rr_q50,rep3,resultado igual a contar_primos(limite),ok,
+A,rr_q50,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q50,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q50,rep3,RR: maior excesso sobre o quantum (ms),ok,2.745 em P1
+A,rr_q50,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.063
+A,rr_q50,rep3,waitpid(-1) retornou ECHILD,ok,
+A,rr_q50,rep4,todas as tarefas finalizadas,ok,
+A,rr_q50,rep4,resultado igual a contar_primos(limite),ok,
+A,rr_q50,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q50,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q50,rep4,RR: maior excesso sobre o quantum (ms),ok,8.121 em P3
+A,rr_q50,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.096
+A,rr_q50,rep4,waitpid(-1) retornou ECHILD,ok,
+A,rr_q50,rep5,todas as tarefas finalizadas,ok,
+A,rr_q50,rep5,resultado igual a contar_primos(limite),ok,
+A,rr_q50,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+A,rr_q50,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+A,rr_q50,rep5,RR: maior excesso sobre o quantum (ms),ok,3.045 em P9
+A,rr_q50,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.092
+A,rr_q50,rep5,waitpid(-1) retornou ECHILD,ok,
+B,fcfs,rep1,todas as tarefas finalizadas,ok,
+B,fcfs,rep1,resultado igual a contar_primos(limite),ok,
+B,fcfs,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,fcfs,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+B,fcfs,rep1,zero suspensoes,ok,0 suspensoes
+B,fcfs,rep1,ordem de inicio conforme a politica,ok,
+B,fcfs,rep1,waitpid(-1) retornou ECHILD,ok,
+B,fcfs,rep2,todas as tarefas finalizadas,ok,
+B,fcfs,rep2,resultado igual a contar_primos(limite),ok,
+B,fcfs,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,fcfs,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+B,fcfs,rep2,zero suspensoes,ok,0 suspensoes
+B,fcfs,rep2,ordem de inicio conforme a politica,ok,
+B,fcfs,rep2,waitpid(-1) retornou ECHILD,ok,
+B,fcfs,rep3,todas as tarefas finalizadas,ok,
+B,fcfs,rep3,resultado igual a contar_primos(limite),ok,
+B,fcfs,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,fcfs,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+B,fcfs,rep3,zero suspensoes,ok,0 suspensoes
+B,fcfs,rep3,ordem de inicio conforme a politica,ok,
+B,fcfs,rep3,waitpid(-1) retornou ECHILD,ok,
+B,fcfs,rep4,todas as tarefas finalizadas,ok,
+B,fcfs,rep4,resultado igual a contar_primos(limite),ok,
+B,fcfs,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,fcfs,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+B,fcfs,rep4,zero suspensoes,ok,0 suspensoes
+B,fcfs,rep4,ordem de inicio conforme a politica,ok,
+B,fcfs,rep4,waitpid(-1) retornou ECHILD,ok,
+B,fcfs,rep5,todas as tarefas finalizadas,ok,
+B,fcfs,rep5,resultado igual a contar_primos(limite),ok,
+B,fcfs,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,fcfs,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+B,fcfs,rep5,zero suspensoes,ok,0 suspensoes
+B,fcfs,rep5,ordem de inicio conforme a politica,ok,
+B,fcfs,rep5,waitpid(-1) retornou ECHILD,ok,
+B,prioridade,rep1,todas as tarefas finalizadas,ok,
+B,prioridade,rep1,resultado igual a contar_primos(limite),ok,
+B,prioridade,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,prioridade,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+B,prioridade,rep1,zero suspensoes,ok,0 suspensoes
+B,prioridade,rep1,ordem de inicio conforme a politica,ok,
+B,prioridade,rep1,waitpid(-1) retornou ECHILD,ok,
+B,prioridade,rep2,todas as tarefas finalizadas,ok,
+B,prioridade,rep2,resultado igual a contar_primos(limite),ok,
+B,prioridade,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,prioridade,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+B,prioridade,rep2,zero suspensoes,ok,0 suspensoes
+B,prioridade,rep2,ordem de inicio conforme a politica,ok,
+B,prioridade,rep2,waitpid(-1) retornou ECHILD,ok,
+B,prioridade,rep3,todas as tarefas finalizadas,ok,
+B,prioridade,rep3,resultado igual a contar_primos(limite),ok,
+B,prioridade,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,prioridade,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+B,prioridade,rep3,zero suspensoes,ok,0 suspensoes
+B,prioridade,rep3,ordem de inicio conforme a politica,ok,
+B,prioridade,rep3,waitpid(-1) retornou ECHILD,ok,
+B,prioridade,rep4,todas as tarefas finalizadas,ok,
+B,prioridade,rep4,resultado igual a contar_primos(limite),ok,
+B,prioridade,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,prioridade,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+B,prioridade,rep4,zero suspensoes,ok,0 suspensoes
+B,prioridade,rep4,ordem de inicio conforme a politica,ok,
+B,prioridade,rep4,waitpid(-1) retornou ECHILD,ok,
+B,prioridade,rep5,todas as tarefas finalizadas,ok,
+B,prioridade,rep5,resultado igual a contar_primos(limite),ok,
+B,prioridade,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,prioridade,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+B,prioridade,rep5,zero suspensoes,ok,0 suspensoes
+B,prioridade,rep5,ordem de inicio conforme a politica,ok,
+B,prioridade,rep5,waitpid(-1) retornou ECHILD,ok,
+B,rr_q10,rep1,todas as tarefas finalizadas,ok,
+B,rr_q10,rep1,resultado igual a contar_primos(limite),ok,
+B,rr_q10,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q10,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q10,rep1,RR: maior excesso sobre o quantum (ms),ok,10.099 em P5
+B,rr_q10,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.046
+B,rr_q10,rep1,waitpid(-1) retornou ECHILD,ok,
+B,rr_q10,rep2,todas as tarefas finalizadas,ok,
+B,rr_q10,rep2,resultado igual a contar_primos(limite),ok,
+B,rr_q10,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q10,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q10,rep2,RR: maior excesso sobre o quantum (ms),ok,21.024 em P5
+B,rr_q10,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.055
+B,rr_q10,rep2,waitpid(-1) retornou ECHILD,ok,
+B,rr_q10,rep3,todas as tarefas finalizadas,ok,
+B,rr_q10,rep3,resultado igual a contar_primos(limite),ok,
+B,rr_q10,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q10,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q10,rep3,RR: maior excesso sobre o quantum (ms),ok,11.012 em P2
+B,rr_q10,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.059
+B,rr_q10,rep3,waitpid(-1) retornou ECHILD,ok,
+B,rr_q10,rep4,todas as tarefas finalizadas,ok,
+B,rr_q10,rep4,resultado igual a contar_primos(limite),ok,
+B,rr_q10,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q10,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q10,rep4,RR: maior excesso sobre o quantum (ms),ok,8.119 em P3
+B,rr_q10,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.038
+B,rr_q10,rep4,waitpid(-1) retornou ECHILD,ok,
+B,rr_q10,rep5,todas as tarefas finalizadas,ok,
+B,rr_q10,rep5,resultado igual a contar_primos(limite),ok,
+B,rr_q10,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q10,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q10,rep5,RR: maior excesso sobre o quantum (ms),ok,9.318 em P3
+B,rr_q10,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.028
+B,rr_q10,rep5,waitpid(-1) retornou ECHILD,ok,
+B,rr_q200,rep1,todas as tarefas finalizadas,ok,
+B,rr_q200,rep1,resultado igual a contar_primos(limite),ok,
+B,rr_q200,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q200,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q200,rep1,RR: maior excesso sobre o quantum (ms),ok,0.750 em P5
+B,rr_q200,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.082
+B,rr_q200,rep1,waitpid(-1) retornou ECHILD,ok,
+B,rr_q200,rep2,todas as tarefas finalizadas,ok,
+B,rr_q200,rep2,resultado igual a contar_primos(limite),ok,
+B,rr_q200,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q200,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q200,rep2,RR: maior excesso sobre o quantum (ms),ok,0.465 em P3
+B,rr_q200,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.278
+B,rr_q200,rep2,waitpid(-1) retornou ECHILD,ok,
+B,rr_q200,rep3,todas as tarefas finalizadas,ok,
+B,rr_q200,rep3,resultado igual a contar_primos(limite),ok,
+B,rr_q200,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q200,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q200,rep3,RR: maior excesso sobre o quantum (ms),ok,2.536 em P2
+B,rr_q200,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.179
+B,rr_q200,rep3,waitpid(-1) retornou ECHILD,ok,
+B,rr_q200,rep4,todas as tarefas finalizadas,ok,
+B,rr_q200,rep4,resultado igual a contar_primos(limite),ok,
+B,rr_q200,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q200,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q200,rep4,RR: maior excesso sobre o quantum (ms),ok,0.417 em P4
+B,rr_q200,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.236
+B,rr_q200,rep4,waitpid(-1) retornou ECHILD,ok,
+B,rr_q200,rep5,todas as tarefas finalizadas,ok,
+B,rr_q200,rep5,resultado igual a contar_primos(limite),ok,
+B,rr_q200,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q200,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q200,rep5,RR: maior excesso sobre o quantum (ms),ok,0.691 em P9
+B,rr_q200,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.250
+B,rr_q200,rep5,waitpid(-1) retornou ECHILD,ok,
+B,rr_q50,rep1,todas as tarefas finalizadas,ok,
+B,rr_q50,rep1,resultado igual a contar_primos(limite),ok,
+B,rr_q50,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q50,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q50,rep1,RR: maior excesso sobre o quantum (ms),ok,7.303 em P5
+B,rr_q50,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.092
+B,rr_q50,rep1,waitpid(-1) retornou ECHILD,ok,
+B,rr_q50,rep2,todas as tarefas finalizadas,ok,
+B,rr_q50,rep2,resultado igual a contar_primos(limite),ok,
+B,rr_q50,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q50,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q50,rep2,RR: maior excesso sobre o quantum (ms),ok,0.697 em P1
+B,rr_q50,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.111
+B,rr_q50,rep2,waitpid(-1) retornou ECHILD,ok,
+B,rr_q50,rep3,todas as tarefas finalizadas,ok,
+B,rr_q50,rep3,resultado igual a contar_primos(limite),ok,
+B,rr_q50,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q50,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q50,rep3,RR: maior excesso sobre o quantum (ms),ok,2.491 em P4
+B,rr_q50,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.108
+B,rr_q50,rep3,waitpid(-1) retornou ECHILD,ok,
+B,rr_q50,rep4,todas as tarefas finalizadas,ok,
+B,rr_q50,rep4,resultado igual a contar_primos(limite),ok,
+B,rr_q50,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q50,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q50,rep4,RR: maior excesso sobre o quantum (ms),ok,1.106 em P1
+B,rr_q50,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.090
+B,rr_q50,rep4,waitpid(-1) retornou ECHILD,ok,
+B,rr_q50,rep5,todas as tarefas finalizadas,ok,
+B,rr_q50,rep5,resultado igual a contar_primos(limite),ok,
+B,rr_q50,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+B,rr_q50,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+B,rr_q50,rep5,RR: maior excesso sobre o quantum (ms),ok,0.398 em P3
+B,rr_q50,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.089
+B,rr_q50,rep5,waitpid(-1) retornou ECHILD,ok,
+C,fcfs,rep1,todas as tarefas finalizadas,ok,
+C,fcfs,rep1,resultado igual a contar_primos(limite),ok,
+C,fcfs,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,fcfs,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+C,fcfs,rep1,zero suspensoes,ok,0 suspensoes
+C,fcfs,rep1,ordem de inicio conforme a politica,ok,
+C,fcfs,rep1,waitpid(-1) retornou ECHILD,ok,
+C,fcfs,rep2,todas as tarefas finalizadas,ok,
+C,fcfs,rep2,resultado igual a contar_primos(limite),ok,
+C,fcfs,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,fcfs,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+C,fcfs,rep2,zero suspensoes,ok,0 suspensoes
+C,fcfs,rep2,ordem de inicio conforme a politica,ok,
+C,fcfs,rep2,waitpid(-1) retornou ECHILD,ok,
+C,fcfs,rep3,todas as tarefas finalizadas,ok,
+C,fcfs,rep3,resultado igual a contar_primos(limite),ok,
+C,fcfs,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,fcfs,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+C,fcfs,rep3,zero suspensoes,ok,0 suspensoes
+C,fcfs,rep3,ordem de inicio conforme a politica,ok,
+C,fcfs,rep3,waitpid(-1) retornou ECHILD,ok,
+C,fcfs,rep4,todas as tarefas finalizadas,ok,
+C,fcfs,rep4,resultado igual a contar_primos(limite),ok,
+C,fcfs,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,fcfs,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+C,fcfs,rep4,zero suspensoes,ok,0 suspensoes
+C,fcfs,rep4,ordem de inicio conforme a politica,ok,
+C,fcfs,rep4,waitpid(-1) retornou ECHILD,ok,
+C,fcfs,rep5,todas as tarefas finalizadas,ok,
+C,fcfs,rep5,resultado igual a contar_primos(limite),ok,
+C,fcfs,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,fcfs,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+C,fcfs,rep5,zero suspensoes,ok,0 suspensoes
+C,fcfs,rep5,ordem de inicio conforme a politica,ok,
+C,fcfs,rep5,waitpid(-1) retornou ECHILD,ok,
+C,prioridade,rep1,todas as tarefas finalizadas,ok,
+C,prioridade,rep1,resultado igual a contar_primos(limite),ok,
+C,prioridade,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,prioridade,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+C,prioridade,rep1,zero suspensoes,ok,0 suspensoes
+C,prioridade,rep1,ordem de inicio conforme a politica,ok,
+C,prioridade,rep1,waitpid(-1) retornou ECHILD,ok,
+C,prioridade,rep2,todas as tarefas finalizadas,ok,
+C,prioridade,rep2,resultado igual a contar_primos(limite),ok,
+C,prioridade,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,prioridade,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+C,prioridade,rep2,zero suspensoes,ok,0 suspensoes
+C,prioridade,rep2,ordem de inicio conforme a politica,ok,
+C,prioridade,rep2,waitpid(-1) retornou ECHILD,ok,
+C,prioridade,rep3,todas as tarefas finalizadas,ok,
+C,prioridade,rep3,resultado igual a contar_primos(limite),ok,
+C,prioridade,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,prioridade,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+C,prioridade,rep3,zero suspensoes,ok,0 suspensoes
+C,prioridade,rep3,ordem de inicio conforme a politica,ok,
+C,prioridade,rep3,waitpid(-1) retornou ECHILD,ok,
+C,prioridade,rep4,todas as tarefas finalizadas,ok,
+C,prioridade,rep4,resultado igual a contar_primos(limite),ok,
+C,prioridade,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,prioridade,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+C,prioridade,rep4,zero suspensoes,ok,0 suspensoes
+C,prioridade,rep4,ordem de inicio conforme a politica,ok,
+C,prioridade,rep4,waitpid(-1) retornou ECHILD,ok,
+C,prioridade,rep5,todas as tarefas finalizadas,ok,
+C,prioridade,rep5,resultado igual a contar_primos(limite),ok,
+C,prioridade,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,prioridade,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+C,prioridade,rep5,zero suspensoes,ok,0 suspensoes
+C,prioridade,rep5,ordem de inicio conforme a politica,ok,
+C,prioridade,rep5,waitpid(-1) retornou ECHILD,ok,
+C,rr_q10,rep1,todas as tarefas finalizadas,ok,
+C,rr_q10,rep1,resultado igual a contar_primos(limite),ok,
+C,rr_q10,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q10,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q10,rep1,RR: maior excesso sobre o quantum (ms),ok,10.146 em P3
+C,rr_q10,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.065
+C,rr_q10,rep1,waitpid(-1) retornou ECHILD,ok,
+C,rr_q10,rep2,todas as tarefas finalizadas,ok,
+C,rr_q10,rep2,resultado igual a contar_primos(limite),ok,
+C,rr_q10,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q10,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q10,rep2,RR: maior excesso sobre o quantum (ms),ok,10.173 em P3
+C,rr_q10,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.084
+C,rr_q10,rep2,waitpid(-1) retornou ECHILD,ok,
+C,rr_q10,rep3,todas as tarefas finalizadas,ok,
+C,rr_q10,rep3,resultado igual a contar_primos(limite),ok,
+C,rr_q10,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q10,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q10,rep3,RR: maior excesso sobre o quantum (ms),ok,10.120 em P3
+C,rr_q10,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.039
+C,rr_q10,rep3,waitpid(-1) retornou ECHILD,ok,
+C,rr_q10,rep4,todas as tarefas finalizadas,ok,
+C,rr_q10,rep4,resultado igual a contar_primos(limite),ok,
+C,rr_q10,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q10,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q10,rep4,RR: maior excesso sobre o quantum (ms),ok,2.800 em P2
+C,rr_q10,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.042
+C,rr_q10,rep4,waitpid(-1) retornou ECHILD,ok,
+C,rr_q10,rep5,todas as tarefas finalizadas,ok,
+C,rr_q10,rep5,resultado igual a contar_primos(limite),ok,
+C,rr_q10,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q10,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q10,rep5,RR: maior excesso sobre o quantum (ms),ok,55.490 em P9
+C,rr_q10,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.090
+C,rr_q10,rep5,waitpid(-1) retornou ECHILD,ok,
+C,rr_q200,rep1,todas as tarefas finalizadas,ok,
+C,rr_q200,rep1,resultado igual a contar_primos(limite),ok,
+C,rr_q200,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q200,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q200,rep1,RR: maior excesso sobre o quantum (ms),ok,35.770 em P6
+C,rr_q200,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.188
+C,rr_q200,rep1,waitpid(-1) retornou ECHILD,ok,
+C,rr_q200,rep2,todas as tarefas finalizadas,ok,
+C,rr_q200,rep2,resultado igual a contar_primos(limite),ok,
+C,rr_q200,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q200,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q200,rep2,RR: maior excesso sobre o quantum (ms),ok,0.522 em P1
+C,rr_q200,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.136
+C,rr_q200,rep2,waitpid(-1) retornou ECHILD,ok,
+C,rr_q200,rep3,todas as tarefas finalizadas,ok,
+C,rr_q200,rep3,resultado igual a contar_primos(limite),ok,
+C,rr_q200,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q200,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q200,rep3,RR: maior excesso sobre o quantum (ms),ok,0.519 em P1
+C,rr_q200,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.118
+C,rr_q200,rep3,waitpid(-1) retornou ECHILD,ok,
+C,rr_q200,rep4,todas as tarefas finalizadas,ok,
+C,rr_q200,rep4,resultado igual a contar_primos(limite),ok,
+C,rr_q200,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q200,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q200,rep4,RR: maior excesso sobre o quantum (ms),ok,0.956 em P5
+C,rr_q200,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.101
+C,rr_q200,rep4,waitpid(-1) retornou ECHILD,ok,
+C,rr_q200,rep5,todas as tarefas finalizadas,ok,
+C,rr_q200,rep5,resultado igual a contar_primos(limite),ok,
+C,rr_q200,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q200,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q200,rep5,RR: maior excesso sobre o quantum (ms),ok,0.668 em P1
+C,rr_q200,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.134
+C,rr_q200,rep5,waitpid(-1) retornou ECHILD,ok,
+C,rr_q50,rep1,todas as tarefas finalizadas,ok,
+C,rr_q50,rep1,resultado igual a contar_primos(limite),ok,
+C,rr_q50,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q50,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q50,rep1,RR: maior excesso sobre o quantum (ms),ok,5.496 em P2
+C,rr_q50,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.050
+C,rr_q50,rep1,waitpid(-1) retornou ECHILD,ok,
+C,rr_q50,rep2,todas as tarefas finalizadas,ok,
+C,rr_q50,rep2,resultado igual a contar_primos(limite),ok,
+C,rr_q50,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q50,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q50,rep2,RR: maior excesso sobre o quantum (ms),ok,2.882 em P9
+C,rr_q50,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.066
+C,rr_q50,rep2,waitpid(-1) retornou ECHILD,ok,
+C,rr_q50,rep3,todas as tarefas finalizadas,ok,
+C,rr_q50,rep3,resultado igual a contar_primos(limite),ok,
+C,rr_q50,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q50,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q50,rep3,RR: maior excesso sobre o quantum (ms),ok,2.885 em P9
+C,rr_q50,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.087
+C,rr_q50,rep3,waitpid(-1) retornou ECHILD,ok,
+C,rr_q50,rep4,todas as tarefas finalizadas,ok,
+C,rr_q50,rep4,resultado igual a contar_primos(limite),ok,
+C,rr_q50,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q50,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q50,rep4,RR: maior excesso sobre o quantum (ms),ok,6.374 em P9
+C,rr_q50,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.107
+C,rr_q50,rep4,waitpid(-1) retornou ECHILD,ok,
+C,rr_q50,rep5,todas as tarefas finalizadas,ok,
+C,rr_q50,rep5,resultado igual a contar_primos(limite),ok,
+C,rr_q50,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+C,rr_q50,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+C,rr_q50,rep5,RR: maior excesso sobre o quantum (ms),ok,7.731 em P9
+C,rr_q50,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.111
+C,rr_q50,rep5,waitpid(-1) retornou ECHILD,ok,
+D,fcfs,rep1,todas as tarefas finalizadas,ok,
+D,fcfs,rep1,resultado igual a contar_primos(limite),ok,
+D,fcfs,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,fcfs,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+D,fcfs,rep1,zero suspensoes,ok,0 suspensoes
+D,fcfs,rep1,ordem de inicio conforme a politica,ok,
+D,fcfs,rep1,waitpid(-1) retornou ECHILD,ok,
+D,fcfs,rep2,todas as tarefas finalizadas,ok,
+D,fcfs,rep2,resultado igual a contar_primos(limite),ok,
+D,fcfs,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,fcfs,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+D,fcfs,rep2,zero suspensoes,ok,0 suspensoes
+D,fcfs,rep2,ordem de inicio conforme a politica,ok,
+D,fcfs,rep2,waitpid(-1) retornou ECHILD,ok,
+D,fcfs,rep3,todas as tarefas finalizadas,ok,
+D,fcfs,rep3,resultado igual a contar_primos(limite),ok,
+D,fcfs,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,fcfs,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+D,fcfs,rep3,zero suspensoes,ok,0 suspensoes
+D,fcfs,rep3,ordem de inicio conforme a politica,ok,
+D,fcfs,rep3,waitpid(-1) retornou ECHILD,ok,
+D,fcfs,rep4,todas as tarefas finalizadas,ok,
+D,fcfs,rep4,resultado igual a contar_primos(limite),ok,
+D,fcfs,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,fcfs,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+D,fcfs,rep4,zero suspensoes,ok,0 suspensoes
+D,fcfs,rep4,ordem de inicio conforme a politica,ok,
+D,fcfs,rep4,waitpid(-1) retornou ECHILD,ok,
+D,fcfs,rep5,todas as tarefas finalizadas,ok,
+D,fcfs,rep5,resultado igual a contar_primos(limite),ok,
+D,fcfs,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,fcfs,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+D,fcfs,rep5,zero suspensoes,ok,0 suspensoes
+D,fcfs,rep5,ordem de inicio conforme a politica,ok,
+D,fcfs,rep5,waitpid(-1) retornou ECHILD,ok,
+D,prioridade,rep1,todas as tarefas finalizadas,ok,
+D,prioridade,rep1,resultado igual a contar_primos(limite),ok,
+D,prioridade,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,prioridade,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+D,prioridade,rep1,zero suspensoes,ok,0 suspensoes
+D,prioridade,rep1,ordem de inicio conforme a politica,ok,
+D,prioridade,rep1,waitpid(-1) retornou ECHILD,ok,
+D,prioridade,rep2,todas as tarefas finalizadas,ok,
+D,prioridade,rep2,resultado igual a contar_primos(limite),ok,
+D,prioridade,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,prioridade,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+D,prioridade,rep2,zero suspensoes,ok,0 suspensoes
+D,prioridade,rep2,ordem de inicio conforme a politica,ok,
+D,prioridade,rep2,waitpid(-1) retornou ECHILD,ok,
+D,prioridade,rep3,todas as tarefas finalizadas,ok,
+D,prioridade,rep3,resultado igual a contar_primos(limite),ok,
+D,prioridade,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,prioridade,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+D,prioridade,rep3,zero suspensoes,ok,0 suspensoes
+D,prioridade,rep3,ordem de inicio conforme a politica,ok,
+D,prioridade,rep3,waitpid(-1) retornou ECHILD,ok,
+D,prioridade,rep4,todas as tarefas finalizadas,ok,
+D,prioridade,rep4,resultado igual a contar_primos(limite),ok,
+D,prioridade,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,prioridade,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+D,prioridade,rep4,zero suspensoes,ok,0 suspensoes
+D,prioridade,rep4,ordem de inicio conforme a politica,ok,
+D,prioridade,rep4,waitpid(-1) retornou ECHILD,ok,
+D,prioridade,rep5,todas as tarefas finalizadas,ok,
+D,prioridade,rep5,resultado igual a contar_primos(limite),ok,
+D,prioridade,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,prioridade,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+D,prioridade,rep5,zero suspensoes,ok,0 suspensoes
+D,prioridade,rep5,ordem de inicio conforme a politica,ok,
+D,prioridade,rep5,waitpid(-1) retornou ECHILD,ok,
+D,rr_q10,rep1,todas as tarefas finalizadas,ok,
+D,rr_q10,rep1,resultado igual a contar_primos(limite),ok,
+D,rr_q10,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q10,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q10,rep1,RR: maior excesso sobre o quantum (ms),ok,6.788 em P9
+D,rr_q10,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.053
+D,rr_q10,rep1,waitpid(-1) retornou ECHILD,ok,
+D,rr_q10,rep2,todas as tarefas finalizadas,ok,
+D,rr_q10,rep2,resultado igual a contar_primos(limite),ok,
+D,rr_q10,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q10,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q10,rep2,RR: maior excesso sobre o quantum (ms),ok,10.121 em P4
+D,rr_q10,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.062
+D,rr_q10,rep2,waitpid(-1) retornou ECHILD,ok,
+D,rr_q10,rep3,todas as tarefas finalizadas,ok,
+D,rr_q10,rep3,resultado igual a contar_primos(limite),ok,
+D,rr_q10,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q10,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q10,rep3,RR: maior excesso sobre o quantum (ms),ok,39.590 em P9
+D,rr_q10,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.058
+D,rr_q10,rep3,waitpid(-1) retornou ECHILD,ok,
+D,rr_q10,rep4,todas as tarefas finalizadas,ok,
+D,rr_q10,rep4,resultado igual a contar_primos(limite),ok,
+D,rr_q10,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q10,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q10,rep4,RR: maior excesso sobre o quantum (ms),ok,16.633 em P3
+D,rr_q10,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.055
+D,rr_q10,rep4,waitpid(-1) retornou ECHILD,ok,
+D,rr_q10,rep5,todas as tarefas finalizadas,ok,
+D,rr_q10,rep5,resultado igual a contar_primos(limite),ok,
+D,rr_q10,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q10,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q10,rep5,RR: maior excesso sobre o quantum (ms),ok,11.511 em P10
+D,rr_q10,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.081
+D,rr_q10,rep5,waitpid(-1) retornou ECHILD,ok,
+D,rr_q200,rep1,todas as tarefas finalizadas,ok,
+D,rr_q200,rep1,resultado igual a contar_primos(limite),ok,
+D,rr_q200,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q200,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q200,rep1,RR: maior excesso sobre o quantum (ms),ok,0.463 em P9
+D,rr_q200,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.265
+D,rr_q200,rep1,waitpid(-1) retornou ECHILD,ok,
+D,rr_q200,rep2,todas as tarefas finalizadas,ok,
+D,rr_q200,rep2,resultado igual a contar_primos(limite),ok,
+D,rr_q200,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q200,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q200,rep2,RR: maior excesso sobre o quantum (ms),ok,0.463 em P6
+D,rr_q200,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.267
+D,rr_q200,rep2,waitpid(-1) retornou ECHILD,ok,
+D,rr_q200,rep3,todas as tarefas finalizadas,ok,
+D,rr_q200,rep3,resultado igual a contar_primos(limite),ok,
+D,rr_q200,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q200,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q200,rep3,RR: maior excesso sobre o quantum (ms),ok,0.424 em P4
+D,rr_q200,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.268
+D,rr_q200,rep3,waitpid(-1) retornou ECHILD,ok,
+D,rr_q200,rep4,todas as tarefas finalizadas,ok,
+D,rr_q200,rep4,resultado igual a contar_primos(limite),ok,
+D,rr_q200,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q200,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q200,rep4,RR: maior excesso sobre o quantum (ms),ok,0.698 em P5
+D,rr_q200,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.211
+D,rr_q200,rep4,waitpid(-1) retornou ECHILD,ok,
+D,rr_q200,rep5,todas as tarefas finalizadas,ok,
+D,rr_q200,rep5,resultado igual a contar_primos(limite),ok,
+D,rr_q200,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q200,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q200,rep5,RR: maior excesso sobre o quantum (ms),ok,0.475 em P8
+D,rr_q200,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.278
+D,rr_q200,rep5,waitpid(-1) retornou ECHILD,ok,
+D,rr_q50,rep1,todas as tarefas finalizadas,ok,
+D,rr_q50,rep1,resultado igual a contar_primos(limite),ok,
+D,rr_q50,rep1,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q50,rep1,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q50,rep1,RR: maior excesso sobre o quantum (ms),ok,1.046 em P8
+D,rr_q50,rep1,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.110
+D,rr_q50,rep1,waitpid(-1) retornou ECHILD,ok,
+D,rr_q50,rep2,todas as tarefas finalizadas,ok,
+D,rr_q50,rep2,resultado igual a contar_primos(limite),ok,
+D,rr_q50,rep2,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q50,rep2,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q50,rep2,RR: maior excesso sobre o quantum (ms),ok,1.639 em P1
+D,rr_q50,rep2,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.110
+D,rr_q50,rep2,waitpid(-1) retornou ECHILD,ok,
+D,rr_q50,rep3,todas as tarefas finalizadas,ok,
+D,rr_q50,rep3,resultado igual a contar_primos(limite),ok,
+D,rr_q50,rep3,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q50,rep3,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q50,rep3,RR: maior excesso sobre o quantum (ms),ok,5.428 em P8
+D,rr_q50,rep3,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.094
+D,rr_q50,rep3,waitpid(-1) retornou ECHILD,ok,
+D,rr_q50,rep4,todas as tarefas finalizadas,ok,
+D,rr_q50,rep4,resultado igual a contar_primos(limite),ok,
+D,rr_q50,rep4,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q50,rep4,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q50,rep4,RR: maior excesso sobre o quantum (ms),ok,0.394 em P2
+D,rr_q50,rep4,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.102
+D,rr_q50,rep4,waitpid(-1) retornou ECHILD,ok,
+D,rr_q50,rep5,todas as tarefas finalizadas,ok,
+D,rr_q50,rep5,resultado igual a contar_primos(limite),ok,
+D,rr_q50,rep5,nunca duas tarefas rodando ao mesmo tempo,ok,[]
+D,rr_q50,rep5,suspensoes de processos.csv batem com eventos.csv,ok,
+D,rr_q50,rep5,RR: maior excesso sobre o quantum (ms),ok,0.747 em P2
+D,rr_q50,rep5,RR: nenhuma fatia menor que o quantum,ok,menor excesso 0.080
+D,rr_q50,rep5,waitpid(-1) retornou ECHILD,ok,
+-,-,-,cenario A: resultado igual nas cinco configuracoes,ok,
+-,-,-,cenario B: resultado igual nas cinco configuracoes,ok,
+-,-,-,cenario C: resultado igual nas cinco configuracoes,ok,
+-,-,-,cenario D: resultado igual nas cinco configuracoes,ok,
