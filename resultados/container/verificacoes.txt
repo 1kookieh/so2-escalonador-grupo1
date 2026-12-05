@@ -1,0 +1,10 @@
+== --cpus=1
+cpu.max: 100000 100000
+pid do shell: 1
+kernel: 6.18.33.2-microsoft-standard-WSL2
+== --cpus=2
+cpu.max: 200000 100000
+pid do shell: 1
+kernel: 6.18.33.2-microsoft-standard-WSL2
+== instancia WSL
+6.18.33.2-microsoft-standard-WSL2
